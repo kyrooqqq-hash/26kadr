@@ -14,7 +14,7 @@ export default function Home() {
 
       <Header/>
 
-      <div className=" bg-[#000000] items-center flex flex-col pt-100 gap-8">
+      <div className=" bg-[#000000] items-center flex flex-col pt-100 gap-8 min-h-screen relative">
 
         <h1 className="text-[#ffffff] text-8xl flex">ПАРТНЁРСКИЕ ПРОЕКТЫ 26 КАДР</h1>
         <p className="text-2xl text-center">
@@ -37,7 +37,7 @@ export default function Home() {
             
           </div>
 
-          <Image className="pt-80"
+          <Image className="pt-80 w-full absolute bottom-0"
             src={Gap}
             width={2600}
             height={86}
@@ -46,10 +46,10 @@ export default function Home() {
         
       </div>
 
-      <div className="  bg-[#ffffff] flex flex-col gap- px-[256px] py-25">
+      <div className="  bg-[#ffffff] flex flex-col px-[256px] py-25 w-full items-center">
       
-        <h2 className="text-[#000000] text-[48px] pb-[36px] font-bold">КЕЙСЫ</h2>
-        <div className=" flex flex-col gap-8 ">
+        <h2 className="text-[#000000] text-[48px] pb-[36px] font-bold pr-[1800px]">КЕЙСЫ</h2>
+        <div className=" flex flex-col gap-8">
 
           <div className=" flex flex-row gap-16">
             <Card/>
@@ -73,7 +73,7 @@ export default function Home() {
 
       </div>
 
-      <div className="flex flex-row pt-50 px-[256px] justify-between pb-25">
+      <div className="flex flex-row pt-50 px-[256px] pb-25 gap-[460px] justify-center">
 
         <div className="flex flex-col gap-4">
           <h2 className="text-[#000000] text-[48px] font-bold">СТАНЬТЕ ПАРТНЁРОМ 26 КАДР</h2>
@@ -84,6 +84,7 @@ export default function Home() {
         </div>
 
         <div className="flex flex-col gap-4">
+
           <p className=" bg-[#F2F2F2] rounded-2xl w-[800px] h-[60px] text-[#000000] items-center flex p-8 text-[20px]">ФИО</p>
           <p className=" bg-[#F2F2F2] rounded-2xl w-[800px] h-[60px] text-[#000000] items-center flex p-8 text-[20px]">Email или телефон</p>
           <p className=" bg-[#F2F2F2] rounded-2xl w-[800px] h-[60px] text-[#000000] items-center flex p-8 text-[20px]">Компания</p>
@@ -98,12 +99,15 @@ export default function Home() {
       </div>
 
       <div className=" bg-[#000000] items-center flex flex-col">
-        <Image
-          src={Gap2}
-          width={2600}
-          height={86}
-          alt="z"
-        />
+        <div className="flex w-full">
+          <Image className="flex w-full"
+            src={Gap2}
+            width={2600}
+            height={86}
+            alt="z"
+          />
+        </div>
+        
 
         <Footer/>
 
